@@ -1,0 +1,232 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Solway", serif; /* same font to all contents*/
+}
+nav {
+  margin-left: 100px;
+  display: flex; /* display content in left*/
+  justify-content: space-between; /* space btweeen the content*/
+  align-items: center; /* diplay contents in center*/
+}
+nav img {
+  width: 150px;
+}
+nav li {
+  display: inline; /* display in sameline*/
+  margin-right: 20px; /*move to rights*/
+}
+nav a {
+  text-decoration: none; /*remove underline of list*/
+  color: black;
+  font-size: 20px;
+  font-weight: 600;
+}
+/* pseudo class */
+nav a:hover {
+  color: rgb(209, 15, 15);
+  text-decoration: underline;
+}
+/*  style home section*/
+/* top right bottom left*/
+#home {
+  margin: 100px 0px 0px 100px;
+  position: relative; /* parent class*/
+  height: 70vh;
+}
+
+.home-contents h1 {
+  font-family: "Pacifico", cursive; /* font for ana*/
+  font-size: 40px;
+  margin-bottom: 50px;
+}
+/* home contents width reduce*/
+.home-contents {
+  width: 38%;
+}
+
+.home-contents p {
+  margin-bottom: 15px;
+  text-align: justify;
+}
+.home-contents a {
+  /*download button */
+  text-decoration: none;
+  background-color: black;
+  padding: 8px;
+  color: wheat;
+  border-radius: 7px;
+}
+.secondname {
+  /* second name modify*/
+  color: rgb(237, 171, 28);
+  font-family: "Pacifico", cursive;
+}
+.home-image {
+  width: 60%;
+  height: 73vh; /* changed frome % to vh*/
+  position: absolute; /* postion relative for parent class*/
+  right: 0%;
+  top: -100px;
+}
+.group {
+  /* image style*/
+  position: absolute;
+  height: 100%;
+  left: 0; /* default value for transition*/
+  top: 0;
+  transition: left 3s, top 5s; /* transition  value for left and top*/
+}
+.home-image:hover #girl {
+  /* image move to left*/
+  left: 60px; /* hover value*/
+}
+.home-image:hover #shape {
+  /*image move to right*/
+  top: -50px; /* hover value*/
+}
+#about {
+  margin-left: 100px;
+}
+.main-header {
+  text-align: center;
+}
+.sub-header {
+  text-align: center;
+  color: green;
+}
+.about-container {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 100px;
+  align-items: center;
+}
+.about-image img {
+  /* reduce image size*/
+  width: 100%;
+}
+.about-content p {
+  align-items: justify;
+  margin-bottom: 20px;
+  font-size: large;
+  width: 80%;
+}
+.about-content ul {
+  font-size: large;
+  list-style: none;
+}
+.about-content li {
+  margin: 10px;
+}
+.skills-container {
+  display: grid;
+  grid-template-columns: auto auto;
+  margin-top: 120px;
+  gap: 80px;
+}
+#skills {
+  margin-left: 100px;
+  margin-top: 100px;
+}
+.contact {
+  margin-left: 100px;
+}
+.contact-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+.contact-container i {
+  font-size: 30px;
+}
+.bars {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+.base-bar {
+  background-color: black;
+  height: 0.5rem;
+  width: 100%;
+  border-radius: 0.7rem;
+  position: absolute;
+  top: 30px;
+}
+.html-bar {
+  background-color: orange;
+  position: absolute;
+  width: 89%;
+}
+.css-bar {
+  background-color: orange;
+  position: absolute;
+  width: 79%;
+}
+.javascript-bar {
+  background-color: orange;
+  position: absolute;
+  width: 79%;
+}
+.react-bar {
+  background-color: orange;
+  position: absolute;
+  width: 70%;
+}
+.icon-container {
+  margin-right: 25px;
+  padding: 20px;
+}
+.icon-container a {
+  color: black;
+}
+.icon-container:hover {
+  background-image: linear-gradient(to left, red, green);
+  border-radius: 50%;
+  animation-name: rotate;
+  animation-duration: 4s;
+}
+.icon-container a:hover {
+  color: aliceblue;
+}
+/* animaton  for roating icons in 30 degree */
+@keyframes rotate {
+  0% {
+    transform: rotate(30deg);
+    background-image: linear-gradient(to bottom, red, green);
+  }
+  25% {
+    transform: rotate(-30deg);
+    background-image: linear-gradient(to left, red, green);
+  }
+  50% {
+    transform: rotate(30deg);
+    background-image: linear-gradient(to top, red, green);
+  }
+  100% {
+    transform: rotate(-30deg);
+    background-image: linear-gradient(to right, red, green);
+  }
+}
+footer p{
+  text-align: center;
+  font-weight: 600;
+  margin-top: 70px;
+  
+}
+footer div{
+  float: right;
+  margin-right: 15px;
+}
+html{
+  scroll-behavior: smooth;
+}
+::-webkit-scrollbar{
+  width: 10px;
+}
+::-webkit-scrollbar-track{
+  background-color: rgb(215, 212, 18);
+}
+::-webkit-scrollbar-thumb{
+  background-color: black;
+  border-radius: 10px;
+}

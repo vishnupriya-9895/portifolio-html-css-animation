@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>portfolio</title>
+    <!-- favicon -->
+    <link rel="shortcut icon" href="assests/fav.jpg" type="image/x-icon" />
+    <!-- css -->
+    <link rel="stylesheet" href="./style.css" />
+    <!-- fontawesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&family=Solway:wght@300;400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- animation css -->
+     <!-- in class  -->
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+
+  <!-- aos for animation -->
+   <!-- link paste on outside the body inside the html -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  </head>
+  <body>
+    <!-- header -->
+    <header>
+      <nav>
+        <img src="./assests/logo2.jpg" alt="logo" title="logo" />
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">skills</a></li>
+          <li><a href="#contact"> contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <!--  home section -->
+
+    <section id="home">
+      <!-- parent class -->
+      <!-- create 2 div -->
+      <!-- home contents include p tag  a h1 -->
+      <div class="home-contents">
+        <h1 class="animate__animated animate__pulse">I'm Ana <span class="secondname">Steel</span></h1>
+        <p>
+          This is my offical portifolio website to describe all the details and
+          work experince in web development
+        </p>
+        <a target="_blank" href="./assests/PASSBOOK.pdf">Download cv</a>
+      </div>
+      <div class="home-image">
+        <img class="group" id="shape" src="./assests/shape.png" alt="" />
+        <img class="group" id="girl" src="./assests/girls.png" alt="" />
+      </div>
+    </section>
+    <!-- about section -->
+    <section id="about">
+      <h1 class="main-header animate__animated animate__pulse">About me</h1>
+      <h4 class="sub-header">Introduction</h4>
+      <div class="about-container">
+        <div   data-aos="fade-right" class="about-image">
+          <img src="./assests/about.jpg" alt="" />
+        </div>
+        <div class="about-content">
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo magni
+            ipsa numquam libero est, corrupti fuga, repudiandae quas ducimus
+            ipsam veniam possimus obcaecati odit pariatur nam, officiis
+            consequuntur asperiores sapiente?
+          </p>
+          <ul>
+            <li><i class="fa-solid fa-user"></i>Anna steel</li>
+            <li><i class="fa-solid fa-phone"></i>98957877</li>
+            <li><i class="fa-solid fa-envelope"></i>annasteel@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <!-- skills section -->
+    <section id="skills">
+      <h1 class="main-header">skills</h1>
+      <h4 class="sub-header">my skills</h4>
+      <div class="skills-container">
+        <!-- 2 div -->
+        <div class="chart-container">
+          <!-- html bar -->
+          <div class="bars">
+            <h1 class="bar-head">Html</h1>
+            <span class="bar-percentage">89%</span>
+            <!-- 2 div for chart bar -->
+            <div class="base-bar"></div>
+            <div class="html-bar base-bar"></div>
+          </div>
+          <br />
+          <!-- css -->
+          <div class="bars">
+            <h1 class="bar-head">Css</h1>
+            <span class="bar-percentage">79%</span>
+            <!-- 2 div for  chartbar -->
+            <div class="base-bar"></div>
+            <div class="css-bar base-bar"></div>
+          </div>
+          <br />
+          <!-- javascript -->
+          <div class="bars">
+            <h1 class="bar-head">Javascript</h1>
+            <span class="bar-percentage">92%</span>
+            <!-- 2 div for  chart bar -->
+            <div class="base-bar"></div>
+            <div class="javascript-bar base-bar"></div>
+          </div>
+          <br />
+          <!-- react -->
+          <div class="bars">
+            <h1 class="bar-head">React</h1>
+            <span class="bar-percentage">70%</span>
+            <!-- 2 div for chart bar -->
+            <div class="base-bar"></div>
+            <div class="react-bar base-bar"></div>
+          </div>
+          <br />
+        </div>
+        <div  data-aos="fade-right" class="skil-image">
+          <img src="./assests/skills 2.jpg" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <!-- contact section -->
+    <section id="contact"></section>
+    <h1 class="main-header">contact</h1>
+    <h4 class="sub-header">my contacts</h4>
+    <div class="contact-container">
+      <div class="icon-container"><a href=
+><i class="fa-brands fa-instagram"></i></a></div>
+      <div class="icon-container"><a href=""><i class="fa-solid fa-x"></i></a></div>
+      <div class="icon-container"><a href=""><i class="fa-brands fa-facebook"></i></a></div>
+      <div class="icon-container"><a href=""><i class="fa-brands fa-github"></i></a></div>
+      <div class="icon-container"><a href="https://www.linkedin.com/in/vishnu-priya-a57254366/"><i class="fa-brands fa-linkedin"></i></a></div>
+      <div class="icon-container"><a href=""><i class="fa-solid fa-envelope"></i></a></div>
+    </div>
+    <!-- footer -->
+     <footer>
+      <p>&copy portfolio website-JULY 2025, a rights reserverd to &reg;ana steel</p>
+      <div class="icon-container">
+        <a href=""><i class="fa-solid fa-arrow-up"></i></a>
+      </div>
+     </footer>
+  </body>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+  AOS.init();
+</script>
+</html>
